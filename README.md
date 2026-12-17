@@ -4,7 +4,7 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-> **EMMA+** est une plateforme e-commerce conviviale et moderne spécialisée dans la vente de produits vivriers frais et de paniers maraîchers livrés à domicile à Pointe-Noire.
+> **EMMA+** est une plateforme e-commerce conviviale et moderne spécialisée dans la vente de produits vivriers frais (developpés dans le cadre d'un projet scolaire) .
 
 ---
 
